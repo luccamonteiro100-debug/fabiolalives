@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live gratuita com Fabíola Lacerda · Terças e quintas, 8h30, no Instagram</title>
+<meta name="description" content="Sua vocação precisa de um plano para começar a viver o seu chamado. Lives gratuitas com Fabíola Lacerda, toda terça e quinta, às 8h30, ao vivo no Instagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-tint: #f1ecf4;
+  --purple: #40345d;
+  --purple-dark: #2c2340;
+  --purple-soft: #6a5a8f;
+  --white: #ffffff;
+  --ink: #2a2333;
+  --border: rgba(64, 52, 93, 0.14);
+  --shadow: 0 20px 50px rgba(64, 52, 93, 0.12);
+  --serif: "Playfair Display", serif;
+  --sans: "Inter", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--white);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+
+.container {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.container--narrow { max-width: 760px; }
+
+.center { text-align: center; }
+
+.eyebrow {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--purple);
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 8px 16px;
+  border-radius: 999px;
+  margin-bottom: 22px;
+}
+
+.eyebrow--dark { background: var(--bg-tint); }
+.eyebrow--light {
+  background: rgba(255,255,255,0.08);
+  color: var(--white);
+  border-color: rgba(255,255,255,0.25);
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  background: var(--bg-tint);
+  padding: 72px 0 56px;
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.hero__grid--reverse .hero__media { order: 2; }
+.hero__grid--reverse .hero__copy { order: 1; }
+
+.hero__title {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(30px, 3.6vw, 44px);
+  line-height: 1.18;
+  color: var(--purple-dark);
+  margin: 0 0 20px;
+}
+
+.hero__subtitle {
+  font-size: 18px;
+  color: var(--ink);
+  margin: 0 0 24px;
+  max-width: 560px;
+}
+
+.hero__bullets {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px;
+}
+
+.hero__bullets li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 12px;
+  font-size: 16px;
+  max-width: 540px;
+}
+
+.hero__bullets li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--purple);
+  font-weight: 700;
+}
+
+.hero__media img {
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.hero__media--small img { border-radius: 20px; }
+
+/* ---------- FORM CARD ---------- */
+.card-form {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  max-width: 520px;
+  margin-bottom: 22px;
+}
+
+.card-form--dark {
+  background: rgba(255,255,255,0.06);
+  border-color: rgba(255,255,255,0.18);
+  box-shadow: none;
+  margin: 32px auto 0;
+  text-align: left;
+}
+
+.lead-form .field { margin-bottom: 14px; }
+
+.lead-form label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--purple-dark);
+}
+
+.card-form--dark label { color: var(--white); }
+
+.lead-form input {
+  width: 100%;
+  padding: 13px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  font-family: var(--sans);
+  font-size: 15px;
+  background: var(--white);
+  color: var(--ink);
+}
+
+.lead-form input:focus {
+  outline: none;
+  border-color: var(--purple);
+}
+
+.reassurance {
+  font-size: 13px;
+  color: var(--purple-soft);
+  margin: 14px 0 0;
+  text-align: center;
+}
+
+.card-form--dark .reassurance { color: rgba(255,255,255,0.7); }
+
+.lead-form__success { text-align: center; padding: 8px 0; }
+.lead-form__success p { margin: 0 0 16px; font-size: 16px; }
+.card-form--dark .lead-form__success p { color: var(--white); }
+
+/* ---------- BUTTONS ---------- */
+.btn {
+  display: inline-block;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 16px 28px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+
+.btn--primary {
+  background: var(--purple);
+  color: var(--white);
+}
+
+.btn--primary:hover { transform: translateY(-2px); box-shadow: 0 12px 24px rgba(64,52,93,0.28); }
+
+.btn--block { width: 100%; text-align: center; }
+
+.btn--small { padding: 11px 20px; font-size: 13.5px; white-space: nowrap; }
+
+.btn--whatsapp {
+  background: #25D366;
+  color: var(--white);
+  width: 100%;
+  text-align: center;
+}
+
+/* ---------- INSTAGRAM CHIP ---------- */
+.insta-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--purple-dark);
+  text-decoration: none;
+}
+
+.insta-chip--dark { color: var(--white); }
+
+.insta-chip__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #E1306C;
+  display: inline-block;
+  box-shadow: 0 0 0 3px rgba(225,48,108,0.18);
+}
+
+/* ---------- SECTIONS ---------- */
+.section { padding: 88px 0; }
+.section--white { background: var(--white); }
+.section--tint { background: var(--bg-tint); }
+.section--dark { background: var(--purple-dark); }
+
+.section__title {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(26px, 3vw, 36px);
+  color: var(--purple-dark);
+  line-height: 1.25;
+  margin: 0 0 22px;
+}
+
+.section__title--light { color: var(--white); }
+
+.section__text {
+  font-size: 17px;
+  margin: 0 0 18px;
+  color: var(--ink);
+}
+
+.section__text--light { color: rgba(255,255,255,0.85); }
+
+.section__text--highlight {
+  color: var(--purple-dark);
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/* ---------- CARDS GRID ---------- */
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 40px auto;
+}
+
+.audience-card {
+  background: var(--white);
+  border-radius: 18px;
+  padding: 32px;
+  border: 1px solid var(--border);
+}
+
+.audience-card h3 {
+  font-family: var(--serif);
+  font-size: 21px;
+  color: var(--purple-dark);
+  margin: 0 0 18px;
+}
+
+.check-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.check-list li {
+  position: relative;
+  padding-left: 26px;
+  margin-bottom: 12px;
+  font-size: 15.5px;
+}
+
+.check-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--purple);
+  font-weight: 700;
+}
+
+/* ---------- QUOTE ---------- */
+.quote-section {
+  background: var(--purple);
+  padding: 80px 0;
+}
+
+.quote {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(22px, 2.6vw, 30px);
+  color: var(--white);
+  line-height: 1.4;
+  margin: 0 0 20px;
+}
+
+.quote__author {
+  color: rgba(255,255,255,0.75);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* ---------- ABOUT ---------- */
+.about__grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.about__gallery {
+  position: relative;
+  padding-bottom: 40px;
+}
+
+.about__photo--main {
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  width: 100%;
+}
+
+.about__photo--secondary {
+  position: absolute;
+  bottom: 0;
+  right: -20px;
+  width: 46%;
+  border: 6px solid var(--white);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.about__role {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--purple);
+  margin: 0 0 18px;
+}
+
+.about__signature {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 19px;
+  color: var(--purple-dark);
+  border-left: 3px solid var(--purple);
+  padding-left: 18px;
+  margin: 24px 0;
+}
+
+.stats-row {
+  display: flex;
+  gap: 28px;
+  margin: 28px 0;
+  flex-wrap: wrap;
+}
+
+.stat { display: flex; flex-direction: column; }
+.stat strong { font-family: var(--serif); font-size: 19px; color: var(--purple-dark); }
+.stat span { font-size: 13px; color: var(--purple-soft); }
+
+/* ---------- COUNTDOWN ---------- */
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 36px 0 12px;
+}
+
+.countdown__unit {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 14px;
+  padding: 16px 20px;
+  min-width: 76px;
+  text-align: center;
+}
+
+.countdown__unit span {
+  display: block;
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.countdown__unit small {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255,255,255,0.6);
+}
+
+.countdown__label {
+  color: rgba(255,255,255,0.65);
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background: var(--purple-dark);
+  padding: 28px 0 88px;
+  color: rgba(255,255,255,0.6);
+  font-size: 13.5px;
+}
+
+.footer__grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer__links { display: flex; gap: 20px; }
+.footer__links a { color: rgba(255,255,255,0.6); text-decoration: none; }
+.footer__links a:hover { color: var(--white); }
+
+/* ---------- STICKY BAR ---------- */
+.sticky-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--purple-dark);
+  border-top: 1px solid rgba(255,255,255,0.12);
+  padding: 14px 0;
+  transform: translateY(120%);
+  transition: transform 0.35s ease;
+  z-index: 999;
+}
+
+.sticky-bar.is-visible { transform: translateY(0); }
+
+.sticky-bar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.sticky-bar__info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--white);
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+
+.sticky-bar__info strong { color: var(--white); font-variant-numeric: tabular-nums; }
+
+/* ---------- LIVEBAR (contagem no topo) ---------- */
+.livebar {
+  background: var(--purple);
+  color: var(--white);
+  padding: 12px 0;
+}
+
+.livebar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.livebar__label {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.85);
+}
+
+.livebar__units { display: flex; gap: 18px; }
+
+.livebar__units > div {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: rgba(255,255,255,0.65);
+}
+
+.livebar__units b {
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--white);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 860px) {
+  .hero__grid, .hero__grid--reverse, .about__grid {
+    grid-template-columns: 1fr;
+  }
+  .hero__grid--reverse .hero__media, .hero__grid--reverse .hero__copy { order: initial; }
+  .cards-grid { grid-template-columns: 1fr; }
+  .about__photo--secondary { right: 0; width: 50%; }
+  .about__gallery { padding-bottom: 30px; margin-bottom: 20px; }
+  .sticky-bar__hide-mobile { display: none; }
+  .section { padding: 60px 0; }
+  .countdown__unit { min-width: 64px; padding: 12px 14px; }
+
+  /* HERO mobile: foto full-bleed + card branco sobreposto */
+  .hero { padding: 0 0 6px; }
+  .hero__grid { gap: 0; }
+  .hero .hero__media { order: -1; margin: 0 -24px; }
+  .hero .hero__media img {
+    border-radius: 0;
+    box-shadow: none;
+    width: 100%;
+    height: 54vh;
+    object-fit: cover;
+    object-position: 50% 16%;
+  }
+  .hero .hero__copy {
+    background: var(--white);
+    margin: -30px -24px 0;
+    padding: 34px 22px 6px;
+    border-radius: 26px 26px 0 0;
+    position: relative;
+    z-index: 2;
+  }
+  .hero .hero__copy .eyebrow { background: var(--bg-tint); }
+  .hero__title { font-size: 27px; }
+  .hero__subtitle { font-size: 16px; }
+  .card-form { padding: 22px; }
+
+  /* "não perca": imagem volta ao normal (não é full-bleed) */
+  .hero__media--small { margin: 0; }
+  .hero__media--small img { border-radius: 18px; }
+}
+
+@media (max-width: 480px) {
+  .livebar__inner { gap: 6px 14px; }
+  .livebar__label { width: 100%; text-align: center; font-size: 11px; margin-bottom: 2px; }
+  .livebar__units { gap: 14px; }
+  .livebar__units b { font-size: 18px; }
+  .countdown { gap: 10px; }
+  .countdown__unit { min-width: 60px; padding: 10px 12px; }
+  .countdown__unit span { font-size: 22px; }
+}
+</style>
+</head>
+<body>
+
+<!-- BARRA DE CONTAGEM (topo) -->
+<div class="livebar">
+  <div class="container livebar__inner">
+    <span class="livebar__label">A live começa em</span>
+    <div class="livebar__units">
+      <div><b data-cd="days">00</b><span>dias</span></div>
+      <div><b data-cd="hours">00</b><span>horas</span></div>
+      <div><b data-cd="minutes">00</b><span>min</span></div>
+      <div><b data-cd="seconds">00</b><span>seg</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="topo">
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <span class="eyebrow">Live gratuita · Terças e quintas · 8h30 · Instagram</span>
+      <h1 class="hero__title">Sua vocação precisa de um plano para começar a viver o seu chamado.</h1>
+      <p class="hero__subtitle">Toda <strong>terça e quinta, às 8h30</strong>, ao vivo no Instagram, a Fabíola Lacerda te mostra como transformar o chamado que Deus colocou em você em um propósito organizado, à luz da Bíblia.</p>
+
+      <ul class="hero__bullets">
+        <li>Receba o aviso de cada live direto no seu WhatsApp;</li>
+        <li>Entre no <strong>Grupo VIP com Fabíola Lacerda</strong> e caminhe ao lado de mulheres com o mesmo chamado;</li>
+        <li>Dê os primeiros passos para sair da insegurança e viver o seu chamado com direção.</li>
+      </ul>
+
+      <div class="card-form" id="inscricao">
+        <form class="lead-form" data-form="hero">
+          <div class="field">
+            <label for="nome-hero">Nome</label>
+            <input type="text" id="nome-hero" name="nome" placeholder="Seu nome completo" required>
+          </div>
+          <div class="field">
+            <label for="email-hero">Melhor e-mail</label>
+            <input type="email" id="email-hero" name="email" placeholder="voce@email.com" required>
+          </div>
+          <div class="field">
+            <label for="whatsapp-hero">WhatsApp (com DDD)</label>
+            <input type="tel" id="whatsapp-hero" name="whatsapp" placeholder="(11) 91234-5678" required>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">Garantir minha vaga no Grupo VIP</button>
+        </form>
+        <div class="lead-form__success" hidden>
+          <p><strong>Prontinho!</strong> Você já está a um passo do Grupo VIP com Fabíola Lacerda.</p>
+          <a href="#" class="btn btn--whatsapp" data-role="whatsapp-link" target="_blank" rel="noopener">Entrar no Grupo VIP agora</a>
+        </div>
+        <p class="reassurance">Fique tranquila: aqui não tem fórmula mágica nem promessa vazia. Só direção, acolhimento e a Palavra.</p>
+      </div>
+
+      <a class="insta-chip" href="https://www.instagram.com/fabiolalacerdaoficial/" target="_blank" rel="noopener">
+        <span class="insta-chip__dot"></span>
+        As lives acontecem ao vivo no Instagram <strong>@fabiolalacerdaoficial</strong> →
+      </a>
+    </div>
+
+    <div class="hero__media">
+      <img src="assets/fotos/fabiola-03.jpg" alt="Fabíola Lacerda sorrindo, de braços cruzados, vestindo colete branco sobre blusa lilás" loading="eager">
+    </div>
+  </div>
+</header>
+
+<!-- POR QUE AO VIVO -->
+<section class="section section--white">
+  <div class="container container--narrow center">
+    <span class="eyebrow eyebrow--dark">Por que a live, e por que ao vivo</span>
+    <h2 class="section__title">Propósito não se constrói na teoria. Ele ganha forma ao vivo, com direção.</h2>
+    <p class="section__text">Você já leu livros, participou de congressos e até começou grupos que não tiveram continuidade. E o chamado continua aí. Isso não é falta de fé nem de vontade: quase sempre é falta de direção, de método e de alguém ao seu lado.</p>
+    <p class="section__text">É isso que você encontra nas lives gratuitas da Fabíola, toda <strong>terça e quinta às 8h30, ao vivo no Instagram</strong>: direção clara, à luz da Bíblia, para viver o seu chamado com método e continuidade.</p>
+    <p class="section__text section__text--highlight">Ao vivo, porque é no encontro em tempo real, com espaço para pergunta e acolhimento, que a insegurança começa a perder espaço.</p>
+  </div>
+</section>
+
+<!-- PARA QUEM -->
+<section class="section section--tint">
+  <div class="container center">
+    <span class="eyebrow eyebrow--dark">Para quem é</span>
+    <h2 class="section__title">Para qual dessas mulheres essa live foi feita?</h2>
+  </div>
+  <div class="container cards-grid">
+    <div class="audience-card">
+      <h3>Você sente o chamado, mas ainda não começou</h3>
+      <ul class="check-list">
+        <li>Quer iniciar um ministério, grupo ou mentoria para mulheres na sua igreja ou comunidade;</li>
+        <li>Sente que Deus colocou um chamado em você, mas ainda duvida se é capaz;</li>
+        <li>Já tentou começar sozinha e não conseguiu dar continuidade.</li>
+      </ul>
+    </div>
+    <div class="audience-card">
+      <h3>Você já lidera, mas sente que falta estrutura</h3>
+      <ul class="check-list">
+        <li>É esposa de pastor ou líder, ou já coordena grupos, mas sente que falta método;</li>
+        <li>É empreendedora ou mentora cristã e quer servir mulheres com mais segurança;</li>
+        <li>Quer reunir mulheres com consistência, sem depender só da própria força.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container center">
+    <p class="section__text">De um jeito ou de outro, você sai de cada live com mais clareza sobre o seu chamado e menos medo de vivê-lo.</p>
+    <a href="#inscricao" class="btn btn--primary">Quero participar da próxima live</a>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote-section">
+  <div class="container container--narrow center">
+    <p class="quote">“Deus não escolhe as mulheres mais preparadas. Ele prepara as mulheres que decidem responder ao chamado.”</p>
+    <span class="quote__author">— Fabíola Lacerda</span>
+  </div>
+</section>
+
+<!-- NAO PERCA -->
+<section class="section section--white">
+  <div class="container hero__grid hero__grid--reverse">
+    <div class="hero__media hero__media--small">
+      <img src="assets/fotos/fabiola-04.jpg" alt="Fabíola Lacerda segurando um tablet, sorrindo" loading="lazy">
+    </div>
+    <div class="hero__copy">
+      <span class="eyebrow eyebrow--dark">Continuidade</span>
+      <h2 class="section__title">Você não vai querer perder nenhuma live</h2>
+      <p class="section__text">Cada terça e quinta soma. Não é conteúdo solto, é uma caminhada.</p>
+      <ul class="check-list">
+        <li>Você entende quem você é como mulher chamada por Deus, e a insegurança dá lugar à identidade;</li>
+        <li>Você reconhece os dons e talentos que já estão em você e como colocá-los a serviço do seu chamado;</li>
+        <li>Você percebe que o seu chamado existe para cuidar e transformar a vida de outras mulheres;</li>
+        <li>Você caminha ao lado de mulheres com o mesmo chamado, dentro do Grupo VIP com Fabíola Lacerda.</li>
+      </ul>
+      <p class="section__text section__text--highlight">Quanto mais lives você acompanha, mais perto fica de sair do desejo e começar a viver o seu chamado.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE A FABIOLA -->
+<section class="section section--tint" id="sobre">
+  <div class="container about__grid">
+    <div class="about__gallery">
+      <img class="about__photo about__photo--main" src="assets/fotos/fabiola-02.jpg" alt="Retrato de Fabíola Lacerda">
+      <img class="about__photo about__photo--secondary" src="assets/fotos/fabiola-01.jpg" alt="Fabíola Lacerda sorrindo com celular na mão">
+    </div>
+    <div class="about__copy">
+      <span class="eyebrow eyebrow--dark">Quem conduz as lives</span>
+      <h2 class="section__title">Fabíola Lacerda</h2>
+      <p class="about__role">Mentora de mulheres, autora do livro <em>Seja Plena</em>, especialista em Neurociência à luz da Bíblia.</p>
+      <p class="section__text">Idealizadora da Escola de Mentoras, com alunas em 7 países, Fabíola dedica sua vida a ativar mulheres para que vivam o seu chamado.</p>
+      <p class="section__text">Unindo ciência e fé, ela ajuda mulheres como você a transformar insegurança em identidade e chamado em propósito, sempre à luz da Palavra.</p>
+      <p class="about__signature">“Minha missão é ativar mulheres para que vivam o seu chamado.”</p>
+
+      <div class="stats-row">
+        <div class="stat"><strong>7 países</strong><span>Escola de Mentoras</span></div>
+        <div class="stat"><strong>Seja Plena</strong><span>Livro publicado</span></div>
+        <div class="stat"><strong>Ter e Qui</strong><span>Lives, às 8h30</span></div>
+      </div>
+
+      <a class="insta-chip insta-chip--dark" href="https://www.instagram.com/fabiolalacerdaoficial/" target="_blank" rel="noopener">
+        <span class="insta-chip__dot"></span>
+        Seguir @fabiolalacerdaoficial no Instagram →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="section section--dark" id="cta-final">
+  <div class="container center">
+    <span class="eyebrow eyebrow--light">Não assista de fora</span>
+    <h2 class="section__title section__title--light">Sua próxima live com a Fabíola está chegando</h2>
+    <p class="section__text section__text--light">Cadastre-se, entre no Grupo VIP e não perca o próximo encontro ao vivo no Instagram.</p>
+
+    <div class="countdown" data-countdown>
+      <div class="countdown__unit"><span data-cd="days">00</span><small>dias</small></div>
+      <div class="countdown__unit"><span data-cd="hours">00</span><small>horas</small></div>
+      <div class="countdown__unit"><span data-cd="minutes">00</span><small>min</small></div>
+      <div class="countdown__unit"><span data-cd="seconds">00</span><small>seg</small></div>
+    </div>
+    <p class="countdown__label">até a próxima live, ao vivo no Instagram @fabiolalacerdaoficial</p>
+
+    <div class="card-form card-form--dark">
+      <form class="lead-form" data-form="final">
+        <div class="field">
+          <label for="nome-final">Nome</label>
+          <input type="text" id="nome-final" name="nome" placeholder="Seu nome completo" required>
+        </div>
+        <div class="field">
+          <label for="email-final">Melhor e-mail</label>
+          <input type="email" id="email-final" name="email" placeholder="voce@email.com" required>
+        </div>
+        <div class="field">
+          <label for="whatsapp-final">WhatsApp (com DDD)</label>
+          <input type="tel" id="whatsapp-final" name="whatsapp" placeholder="(11) 91234-5678" required>
+        </div>
+        <button type="submit" class="btn btn--primary btn--block">Garantir minha vaga no Grupo VIP</button>
+      </form>
+      <div class="lead-form__success" hidden>
+        <p><strong>Prontinho!</strong> Você já está a um passo do Grupo VIP com Fabíola Lacerda.</p>
+        <a href="#" class="btn btn--whatsapp" data-role="whatsapp-link" target="_blank" rel="noopener">Entrar no Grupo VIP agora</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <p>Todos os direitos reservados © 2026 · Fabíola Lacerda</p>
+    <div class="footer__links">
+      <a href="https://www.instagram.com/fabiolalacerdaoficial/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#">Política de Privacidade</a>
+    </div>
+  </div>
+</footer>
+
+<!-- BARRA FIXA DE CONTAGEM -->
+<div class="sticky-bar" data-sticky-bar>
+  <div class="container sticky-bar__inner">
+    <div class="sticky-bar__info">
+      <span class="insta-chip__dot"></span>
+      <span>A próxima live começa em</span>
+      <strong data-cd-compact></strong>
+      <span class="sticky-bar__hide-mobile">· ao vivo no Instagram @fabiolalacerdaoficial</span>
+    </div>
+    <a href="#inscricao" class="btn btn--primary btn--small">Garantir vaga</a>
+  </div>
+</div>
+
+<script>
+// ==== CONFIGURAÇÃO ====
+// Endpoint do Formspree que recebe os cadastros (nome, e-mail, WhatsApp).
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/xeebvwdy";
+
+// Link de convite do Grupo VIP (WhatsApp) que a Fabíola vai alimentar com os cadastros.
+const WHATSAPP_VIP_LINK = "https://chat.whatsapp.com/HQ1bfCI6Syq2yU1u8tS5s4";
+
+const INSTAGRAM_URL = "https://www.instagram.com/fabiolalacerdaoficial/";
+
+// ==== CONTAGEM REGRESSIVA: próxima terça ou quinta às 8h30 ====
+function getNextLiveDate(from) {
+  const LIVE_HOUR = 8;
+  const LIVE_MINUTE = 30;
+  const LIVE_DAYS = [2, 4]; // 2 = terça, 4 = quinta
+
+  for (let i = 0; i < 8; i++) {
+    const candidate = new Date(from);
+    candidate.setDate(from.getDate() + i);
+    candidate.setHours(LIVE_HOUR, LIVE_MINUTE, 0, 0);
+    if (LIVE_DAYS.includes(candidate.getDay()) && candidate > from) {
+      return candidate;
+    }
+  }
+  return from;
+}
+
+function pad(n) { return String(n).padStart(2, "0"); }
+
+function updateCountdown() {
+  const now = new Date();
+  const target = getNextLiveDate(now);
+  let diff = Math.max(0, target - now);
+
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  diff -= days * (1000 * 60 * 60 * 24);
+  const hours = Math.floor(diff / (1000 * 60 * 60));
+  diff -= hours * (1000 * 60 * 60);
+  const minutes = Math.floor(diff / (1000 * 60));
+  diff -= minutes * (1000 * 60);
+  const seconds = Math.floor(diff / 1000);
+
+  document.querySelectorAll('[data-cd="days"]').forEach(el => el.textContent = pad(days));
+  document.querySelectorAll('[data-cd="hours"]').forEach(el => el.textContent = pad(hours));
+  document.querySelectorAll('[data-cd="minutes"]').forEach(el => el.textContent = pad(minutes));
+  document.querySelectorAll('[data-cd="seconds"]').forEach(el => el.textContent = pad(seconds));
+
+  const compact = `${days}d ${pad(hours)}h ${pad(minutes)}m ${pad(seconds)}s`;
+  document.querySelectorAll('[data-cd-compact]').forEach(el => el.textContent = compact);
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// ==== FORMULÁRIOS (envio AJAX para o Formspree) ====
+function isValidEmail(value) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+}
+
+function isValidWhatsapp(value) {
+  const digits = value.replace(/\D/g, "");
+  return digits.length >= 10 && digits.length <= 11;
+}
+
+document.querySelectorAll(".lead-form").forEach((form) => {
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const nome = form.querySelector('input[name="nome"]').value.trim();
+    const email = form.querySelector('input[name="email"]').value.trim();
+    const whatsapp = form.querySelector('input[name="whatsapp"]').value.trim();
+
+    if (!nome || !isValidEmail(email) || !isValidWhatsapp(whatsapp)) {
+      alert("Confira se o nome, o e-mail e o WhatsApp (com DDD) foram preenchidos corretamente.");
+      return;
+    }
+
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const originalLabel = submitBtn.textContent;
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Enviando...";
+
+    try {
+      const response = await fetch(FORMSPREE_ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          nome,
+          email,
+          whatsapp,
+          origem: "landing-lives-fabiola",
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error("Formspree respondeu com status " + response.status);
+      }
+
+      const card = form.closest(".card-form");
+      const successBox = card.querySelector(".lead-form__success");
+      const whatsappLink = successBox.querySelector('[data-role="whatsapp-link"]');
+
+      whatsappLink.href = WHATSAPP_VIP_LINK || INSTAGRAM_URL;
+
+      form.hidden = true;
+      successBox.hidden = false;
+    } catch (err) {
+      console.error("Falha ao enviar o cadastro.", err);
+      alert("Não foi possível enviar seu cadastro agora. Verifique sua conexão e tente novamente em instantes.");
+      submitBtn.disabled = false;
+      submitBtn.textContent = originalLabel;
+    }
+  });
+});
+
+// ==== BARRA FIXA ====
+const stickyBar = document.querySelector("[data-sticky-bar]");
+const hero = document.getElementById("topo");
+
+if (stickyBar && hero) {
+  const observer = new IntersectionObserver(
+    ([entry]) => {
+      stickyBar.classList.toggle("is-visible", !entry.isIntersecting);
+    },
+    { threshold: 0 }
+  );
+  observer.observe(hero);
+}
+</script>
+</body>
+</html>
